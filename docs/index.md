@@ -1,33 +1,11 @@
-# SCUT BDMA Wiki
+# 欢迎来到 <span>SCUT BDMA Wiki！</span> { .welcome #welcome }
 
-> 华南理工大学 · 大数据管理与应用专业 · 个人课程复习资料
+<aside class="term-definition" markdown>
 
----
+**BDMA**（Big Data Management & Applications，大数据管理与应用）是管理科学与工程类的本科专业．本专业以管理学为基础，综合运用数学、计算机科学和数据科学的方法，研究如何管理和分析大规模商务数据，为企业经营决策提供依据．
 
-## 这是什么
+</aside>
 
-这里是我（[@trilliverse](https://github.com/trilliverse)）本科**大数据管理与应用**（BDMA）专业的课程复习资料库。每门课按章节组织 Markdown 笔记，使用 [MkDocs](https://www.mkdocs.org/) + [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) 渲染，托管在 GitHub Pages 上。
+**SCUT BDMA Wiki** 致力于构建一个免费且持续更新的 **大数据管理与应用** 专业的开源社区，从华南理工大学的专业培养方案出发，我们整理了相关课程的基础知识、定理推导、典型试题等内容，供大家学习和复习时查阅．也希望每一届同学留下的笔记和心得，能成为下一届同学的参考．
 
-设计风格上参考了：
-
-- [OI-wiki](https://oi-wiki.org/) — 视觉模板与组织方式
-- [SCUT-BDA Wiki](https://scut-bda.github.io/BDA-wiki/) — 学院/专业知识库的工程实践
-
-## 它**不是**什么
-
-- 不是 SCUT 大数据管理与应用专业的官方资料库
-- 不是教材替代品；它只是某位学生（我）的复习笔记，可能有错漏
-- 不是面向所有人的学习路径推荐 — 内容次序按我个人复习需求安排
-
-## 如何使用
-
-- 顶部 tab 按 **学科板块** 划分（6 个）：数学 / 计算机科学 / 优化决策 / 数据科学 / 大数据 / 经管
-- 每个板块下列出该板块的课程（共 27 门），每门课再分章节
-- 公式、代码高亮、明暗模式切换、站内搜索均可用
-- 觉得哪里有错？欢迎在 [GitHub Issues](https://github.com/trilliverse/scut-bdma-wiki/issues) 指出
-
-## 入口
-
-- [课程总览](about/courses.md) — 全部 6 板块、27 门课程的全局视图（含边界判定原则）
-- [数学](math/index.md) · [计算机科学](cs/index.md) · [优化决策](opt/index.md) · [数据科学](ds/index.md) · [大数据](bigdata/index.md) · [经管](econ/index.md)
-- [关于本项目](about/about.md) · [贡献指南](about/contribution.md)
+本项目受 [OI-Wiki](https://oi-wiki.org/) 的启发，在编写过程中参考了诸多资料，在此一并致谢．

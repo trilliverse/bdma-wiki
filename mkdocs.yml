@@ -1,6 +1,6 @@
 # Project information
 site_name: SCUT BDMA Wiki
-site_description: 华南理工大学 · 大数据管理与应用专业课程复习资料
+site_description: 大数据管理与应用（Big Data Management & Applications）专业 Wiki，收录课程笔记、例题与学习资料。
 site_author: trilliverse
 site_url: https://trilliverse.github.io/scut-bdma-wiki/
 
@@ -62,6 +62,10 @@ markdown_extensions:
       linenums: true
   - pymdownx.superfences
   - pymdownx.details
+  # 学科简介复用课程总览中的对应分组。
+  - pymdownx.snippets:
+      base_path: !relative $docs_dir/about
+      check_paths: true
   - pymdownx.tabbed:
       alternate_style: true
   - pymdownx.tasklist:
@@ -75,6 +79,7 @@ extra_css:
   - stylesheets/extra.css
 
 extra_javascript:
+  - javascripts/courses.js
   - javascripts/mathjax-config.js
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 
@@ -97,84 +102,57 @@ plugins:
       repository: trilliverse/scut-bdma-wiki
       branch: main
 
-# 导航
-# 每门课在板块下指向自己的占位 .md（"# 课程名 / 计划纳入"）
-# 实际开写时把对应 .md 替换为完整内容，或转为 <course-slug>/index.md + 主题页（topic-slug.md）结构
+hooks:
+  - hooks/navigation.py
+  - hooks/redirects.py
+
+# 正式页面都应出现在导航中，漏写时严格构建会报错。
+validation:
+  nav:
+    omitted_files: warn
+
+# 学科 → 课程 → 已有笔记的主题。
 nav:
-  - 简介:
-      - 首页: index.md
+  - 首页:
+      - 简介: index.md
       - 关于本项目: about/about.md
       - 课程总览: about/courses.md
-      - 贡献指南: about/contribution.md
+      - 如何参与: about/contribution.md
+      - 格式手册: about/format.md
   - 数学:
-      - 板块总览: math/index.md
-      - 微积分: math/calculus.md
-      - 线性代数与解析几何: math/linear-algebra.md
-      - 概率论与数理统计: math/probability-statistics.md
-      - 统计学: math/statistics.md
+      - 数学简介: math/index.md
   - 计算机科学:
-      - 板块总览: cs/index.md
-      - 高级语言程序设计（C++）: cs/cpp.md
-      - 高级语言程序设计（Java）: cs/java.md
-      - Python数据分析: cs/python-data-analysis.md
-      - 数据结构: cs/data-structure.md
-      - 数据库原理与应用: cs/database.md
-      - 计算机网络: cs/computer-network.md
-  - 优化决策:
-      - 板块总览: opt/index.md
+      - 计算机科学简介: cs/index.md
+  - 优化与决策:
+      - 优化与决策简介: opt/index.md
       - 运筹学:
-          - 课程总览: opt/operations-research/index.md
+          - 运筹学概览: opt/operations-research/index.md
           - 线性规划与单纯形法: opt/operations-research/linear-programming.md
-          - 对偶理论与灵敏度分析: opt/operations-research/duality-sensitivity.md
-          - 运输问题: opt/operations-research/transportation.md
-          - 整数规划: opt/operations-research/integer-programming.md
-          - 目标规划: opt/operations-research/goal-programming.md
-          - 动态规划: opt/operations-research/dynamic-programming.md
-          - 图与网络分析: opt/operations-research/graph-network.md
-          - 排队论: opt/operations-research/queueing-theory.md
-          - 存储论: opt/operations-research/inventory-theory.md
-          - 决策分析: opt/operations-research/decision-analysis.md
-      - 最优化理论与应用: opt/optimization.md
-      - 数学建模与优化: opt/mathematical-modeling.md
-      - 博弈论基础: opt/game-theory.md
-  - 最优化:
-      - 课程总览: optimization/index.md
-      - 数学预备知识: optimization/math-preliminaries.md
-      - 无约束优化的最优性条件: optimization/optimality-conditions.md
-      - 一维搜索方法: optimization/line-search.md
-      - 梯度方法: optimization/gradient-methods.md
-      - 牛顿法: optimization/newton-method.md
-  - 计量经济学:
-      - 课程总览: econometrics/index.md
-      - 计量经济学的性质与经济数据: econometrics/nature-and-data.md
-      - 简单回归模型: econometrics/simple-regression.md
-      - 多元回归分析：估计: econometrics/multiple-regression-estimation.md
-      - 多元回归分析：推断: econometrics/multiple-regression-inference.md
-      - OLS 的渐近性质: econometrics/asymptotics.md
-      - 多元回归：深入专题: econometrics/further-topics.md
-      - 含定性信息的回归: econometrics/qualitative.md
-      - 异方差性: econometrics/heteroskedasticity.md
-      - 模型设定与数据问题: econometrics/specification.md
-      - 时间序列数据回归: econometrics/time-series.md
-      - 时间序列的平稳性与渐近性: econometrics/ts-asymptotics.md
-      - 序列相关与异方差: econometrics/serial-correlation.md
-      - Stata 常用命令速查: econometrics/stata-reference.md
+      - 最优化理论与方法:
+          - 最优化理论与方法概览: opt/optimization/index.md
+          - 数学预备知识: opt/optimization/math-preliminaries.md
+          - 无约束优化的最优性条件: opt/optimization/optimality-conditions.md
+          - 一维搜索方法: opt/optimization/line-search.md
+          - 梯度方法: opt/optimization/gradient-methods.md
+          - 牛顿法: opt/optimization/newton-method.md
   - 数据科学:
-      - 板块总览: ds/index.md
-      - 数据挖掘: ds/data-mining.md
-      - 机器学习: ds/machine-learning.md
-      - 深度学习: ds/deep-learning.md
-      - 强化学习: ds/reinforcement-learning.md
-      - 数据可视化分析: ds/data-visualization.md
-  - 大数据:
-      - 板块总览: bigdata/index.md
-      - 大数据导论: bigdata/intro.md
-      - 大数据系统规划与设计: bigdata/systems.md
-      - 云计算技术与架构: bigdata/cloud-computing.md
-      - 数据治理: bigdata/data-governance.md
-  - 经管:
-      - 板块总览: econ/index.md
-      - 经济学原理: econ/economics.md
-      - 管理学原理: econ/management.md
-      - 供应链管理: econ/supply-chain.md
-      - 计量经济学: econ/econometrics.md
+      - 数据科学简介: ds/index.md
+  - 大数据系统:
+      - 大数据系统简介: bigdata/index.md
+  - 经济与管理:
+      - 经济与管理简介: econ/index.md
+      - 计量经济学:
+          - 计量经济学概览: econ/econometrics/index.md
+          - 计量经济学的性质与经济数据: econ/econometrics/nature-and-data.md
+          - 简单回归模型: econ/econometrics/simple-regression.md
+          - 多元回归分析：估计: econ/econometrics/multiple-regression-estimation.md
+          - 多元回归分析：推断: econ/econometrics/multiple-regression-inference.md
+          - OLS 的渐近性质: econ/econometrics/asymptotics.md
+          - 多元回归：深入专题: econ/econometrics/further-topics.md
+          - 含定性信息的回归: econ/econometrics/qualitative.md
+          - 异方差性: econ/econometrics/heteroskedasticity.md
+          - 模型设定与数据问题: econ/econometrics/specification.md
+          - 时间序列数据回归: econ/econometrics/time-series.md
+          - 时间序列的平稳性与渐近性: econ/econometrics/ts-asymptotics.md
+          - 序列相关与异方差: econ/econometrics/serial-correlation.md
+          - Stata 常用命令速查: econ/econometrics/stata-reference.md

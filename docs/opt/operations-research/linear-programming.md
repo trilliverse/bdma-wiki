@@ -2,7 +2,7 @@
 
 ## 知识框架
 
-线性规划（Linear Programming, LP）是整门运筹学的地基：[对偶理论](duality-sensitivity.md)、[运输问题](transportation.md)、[整数规划](integer-programming.md)、[目标规划](goal-programming.md)都建立在它之上。本页要解决三个问题：
+线性规划（Linear Programming, LP）是整门运筹学的地基：对偶理论、运输问题、整数规划、目标规划都建立在它之上。本页要解决三个问题：
 
 - **建模**：把实际问题写成 LP 模型，并化为标准形
 - **直观理解**：两个变量时用图解法求解，建立"可行域是凸多面体、最优解在顶点"的几何直觉

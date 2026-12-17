@@ -136,6 +136,18 @@ nav:
           - 牛顿法: opt/optimization/newton-method.md
   - 数据科学:
       - 数据科学简介: ds/index.md
+      - 机器学习:
+          - 课程概览: ds/machine-learning/index.md
+          - 绪论、模型评估与选择: ds/machine-learning/ch01-02-basics-and-evaluation.md
+          - 线性模型: ds/machine-learning/ch03-linear.md
+          - 决策树: ds/machine-learning/ch04-decision-tree.md
+          - 神经网络: ds/machine-learning/ch05-neural-network.md
+          - 支持向量机: ds/machine-learning/ch06-svm.md
+          - 贝叶斯分类器: ds/machine-learning/ch07-bayes.md
+          - 集成学习: ds/machine-learning/ch08-ensemble.md
+          - 公式速查: ds/machine-learning/cheatsheet.md
+          - 计算练习: ds/machine-learning/practice-calculations.md
+          - 期末实战攻略: ds/machine-learning/exam-guide.md
   - 大数据系统:
       - 大数据系统简介: bigdata/index.md
   - 经济与管理:

@@ -1,51 +1,65 @@
 # 如何参与
 
-感谢您愿意花时间完善 BDMA Wiki！改正一个下标、补上一步推导、分享一道试题，都能帮到下一位读者。
+感谢大家一起完善 BDMA Wiki！改正一个下标、补上一步推导，或是分享一道例题的解法，都能帮到下一位读者．
 
 本站的课程笔记用 Markdown 编写．文字、公式和代码的排版示例见[格式手册](format.md)．
 
 ## 提出问题
 
-如果你发现一处可能有误的结论，或者读到某一步没能跟上，可以直接到 [GitHub Issues](https://github.com/trilliverse/scut-bdma-wiki/issues) 留言。附上页面链接和具体段落，方便大家一起讨论。
+对结论有疑问，或是读到某一步没能跟上，欢迎在 [GitHub Issues](https://github.com/trilliverse/bdma-wiki/issues) 留言．附上页面链接和具体段落，方便大家一起讨论．
 
 !!! example "提问示例"
     在[线性规划与单纯形法](../opt/operations-research/linear-programming.md)的例题里，从第一张表到第二张表时，为什么选这一行作为主元行？能否补充一下比较比值的过程？
 
 ## 在网页上修改
 
-修改一两处文字，在浏览器里就能完成。
+改正错字或补充几句话，在浏览器里就能完成，无需先开 Issue．
 
-1. 打开想修改的页面，点击正文右上角的铅笔图标，或页末的「在 GitHub 上编辑此页」。
-2. 登录 GitHub。如果提示创建个人副本（Fork），按页面提示操作即可。具体步骤可参阅 [GitHub 网页编辑说明](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)。
-3. 修改 Markdown 文件，预览文字和排版。提交时用一句话概括改动，例如「补充单纯形表的主元选择步骤」。
-4. 向本站仓库的 `main` 分支发起 Pull Request（PR），说明修改了哪里、为什么修改。
+1. 打开要修改的页面，点击正文右上角的铅笔图标，或页末的「在 GitHub 上编辑此页」．
+2. 登录 GitHub．如果页面提示创建个人副本（Fork），按提示操作即可．
+3. 编辑 Markdown 文件并预览．将改动提交到新分支，用一句话概括修改内容，如「补充单纯形表的主元选择步骤」．
+4. 向[本站仓库](https://github.com/trilliverse/bdma-wiki)的 `main` 分支发起 Pull Request（PR），简要说明修改的原因．
 
-提交后可以在 PR 中继续讨论。需要补充内容时，向同一个分支追加提交，原 PR 就会一并更新。维护者审核并合并后，你的修改会在下一次发布时出现在网站上。
+具体操作可参阅 [GitHub 网页编辑说明](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)．
 
 ## 整理一门课程 { #new-course }
 
-可以先翻一翻[课程总览](courses.md)，看看已经有哪些笔记。如果打算整理整门课，建议先在 [Issues](https://github.com/trilliverse/scut-bdma-wiki/issues) 里看看是否有同学也在写，方便分工。只整理好一节也可以先分享。
+[课程总览](courses.md)列出了各学科的课程和已有笔记．整理好一节就可以先分享．打算整理整门课时，建议先到 [Issues](https://github.com/trilliverse/bdma-wiki/issues) 看看有没有同学也在写，方便分工．
 
-- **已有课程**　找到对应课程目录，在课程首页的目录里加上新章节的链接。可以参考[运筹学](../opt/operations-research/index.md)的组织方式。
-- **新增课程**　在 `docs/<学科>/<课程>/` 下用 `index.md` 介绍课程，章节文件放在同一目录中，如 `docs/opt/operations-research/linear-programming.md`。尚未动笔的课程只需列在[课程总览](courses.md)中。
-- **更新入口**　在 `mkdocs.yml` 的 `nav` 中加入新页面。课程首页写好后，在 `docs/about/courses.md` 的相应分组里加上链接，学科简介会同步显示。新增课程或重要章节时，也可以在仓库的 `README.md` 中补一条课程更新记录。
+- **补充已有章节**　直接编辑对应的 Markdown 文件．
+- **新增章节**　把新文件放在课程首页 `index.md` 所在的目录．在课程首页加上章节链接，再将章节加入 `mkdocs.yml` 的 `nav`．可以参考[运筹学](../opt/operations-research/index.md)的课程目录．
+- **新增课程**　在 `docs/<学科>/<课程>/` 下编写 `index.md`，介绍课程并列出已有章节．将课程首页和章节加入 `nav`，再到 `docs/about/courses.md` 的对应学科分组中，加上指向课程首页的链接．学科简介会同步显示这份清单．
 
-## 在本地预览
+尚未动笔的课程只在总览中列出名称，等有了正文再建页面．
 
-需要同时修改多个文件，或想检查公式、表格和站内链接时，可以在本地预览。先 Fork [本站仓库](https://github.com/trilliverse/scut-bdma-wiki)，把个人副本克隆到本地，安装 [uv](https://docs.astral.sh/uv/) 后在仓库根目录运行以下命令。
+## 在本地预览与检查
 
-```bash
-uv sync
-./run.sh
+首次参与时，先 Fork [本站仓库](https://github.com/trilliverse/bdma-wiki)，将个人副本克隆到本地．有仓库写入权限的同学可直接克隆本站仓库．
+
+从最新的 `main` 创建工作分支．使用 Agent 协助整理笔记时，可以让它先读一读仓库根目录的 `AGENTS.md`．
+
+安装 [uv](https://docs.astral.sh/uv/getting-started/installation/) 后，在仓库根目录运行以下命令．Windows PowerShell、macOS 和 Linux 终端都可以使用．
+
+```shell
+uv sync --locked
+uv run --locked mkdocs serve --dev-addr 127.0.0.1:9876
 ```
 
-打开 <http://localhost:9876/scut-bdma-wiki/> 查看效果。保存文件后页面会自动刷新。提交前可以在另一个终端检查构建。
+打开[本地预览](http://127.0.0.1:9876/bdma-wiki/)，保存文件后页面会自动刷新．涉及公式、表格或插图时，记得看一眼实际排版．按 `Ctrl+C` 停止预览．
 
-```bash
-uv run mkdocs build --strict
+另开一个终端，进入仓库根目录，运行与 PR 相同的检查．
+
+```shell
+uv run --locked python scripts/check_site.py
 ```
 
-本地默认不加载页面贡献者，无需配置 GitHub 令牌。检查完成后，将修改提交到个人副本的分支，再发起 PR。
+脚本会在临时目录构建网站，检查导航、站内链接、锚点、课程清单和索引．本地检查无需 GitHub 令牌．
+
+提交前，请再核对一遍公式推导、例题结果和[资料出处](format.md#sources)．确认后，将改动提交并推送到工作分支，向本站的 `main` 发起 PR．
+
+## 提交 PR 之后
+
+大家可以在 PR 中讨论修改意见．需要补充内容时，继续向原分支提交并推送即可，原 PR 会一并更新．维护者审核并合并后，改动会在下一次发布时出现在网站上．
 
 ## 许可与致谢
 

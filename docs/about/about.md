@@ -1,6 +1,6 @@
 # 关于本项目
 
-SCUT BDMA Wiki 起源于 [@trilliverse](https://github.com/trilliverse) 在华南理工大学读本科时整理的课程笔记。
+BDMA Wiki 起源于 [@trilliverse](https://github.com/trilliverse) 在华南理工大学读本科时整理的课程笔记。
 
 ## 项目的初衷 { #motivation }
 
@@ -12,7 +12,7 @@ SCUT BDMA Wiki 起源于 [@trilliverse](https://github.com/trilliverse) 在华�
 
 ## 交流与参与
 
-对笔记有疑问，或是想一起整理一门课，欢迎到 [GitHub Issues](https://github.com/trilliverse/scut-bdma-wiki/issues) 交流。第一次编辑页面，可以先读一读[如何参与](contribution.md)。
+对笔记有疑问，或是想一起整理一门课，欢迎到 [GitHub Issues](https://github.com/trilliverse/bdma-wiki/issues) 交流。第一次编辑页面，可以先读一读[如何参与](contribution.md)。
 
 本站由同学们自行维护。课程安排和考核要求请以所在学校和任课教师发布的信息为准。
 

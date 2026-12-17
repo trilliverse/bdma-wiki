@@ -76,6 +76,17 @@
   margin: 0;
 }
 
+.term-definition [data-subject] {
+  --highlight-opacity: 18%;
+  font-weight: 600;
+  white-space: nowrap;
+  background: linear-gradient(transparent 70%, color-mix(in srgb, var(--subject) var(--highlight-opacity), transparent) 70%);
+}
+
+[data-md-color-scheme="slate"] .term-definition [data-subject] {
+  --highlight-opacity: 32%;
+}
+
 /* 学科简介中直接列出课程，窄屏下将分组名放在课程上方。 */
 .md-typeset #courses + ul {
   margin-left: 0;
@@ -185,10 +196,10 @@
   background: color-mix(in srgb, currentColor 10%, transparent);
 }
 
-.course-index #math { --subject: #506dc1; }
-.course-index #cs { --subject: #138477; }
+.course-index #math, .term-definition [data-subject="math"] { --subject: #506dc1; }
+.course-index #cs, .term-definition [data-subject="cs"] { --subject: #138477; }
 .course-index #opt { --subject: #8755bc; }
-.course-index #ds { --subject: #b56816; }
+.course-index #ds, .term-definition [data-subject="ds"] { --subject: #b56816; }
 .course-index #bigdata { --subject: #267da6; }
 .course-index #econ { --subject: #b35167; }
 

@@ -14,7 +14,7 @@
 {%- endif %}
 
 {%- set _repo = config.repo_url | trim('/') %}
-{%- set history_url = _repo ~ '/commits/main/docs/' ~ page.file.src_path %}
+{%- set history_url = _repo ~ '/commits/main/docs/' ~ page.file.src_uri %}
 
 <aside class="md-source-file">
   {%- if updated %}

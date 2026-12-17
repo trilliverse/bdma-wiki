@@ -1,7 +1,7 @@
 [project]
-name = "scut-bdma-wiki"
+name = "bdma-wiki"
 version = "0.0.1"
-description = "SCUT BDMA 专业课程复习 wiki"
+description = "大数据管理与应用专业 Wiki"
 requires-python = ">=3.11"
 dependencies = [
     "mkdocs-material",

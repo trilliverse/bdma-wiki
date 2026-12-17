@@ -1,12 +1,12 @@
 # Project information
-site_name: SCUT BDMA Wiki
+site_name: BDMA Wiki
 site_description: 大数据管理与应用（Big Data Management & Applications）专业 Wiki，收录课程笔记、例题与学习资料。
 site_author: trilliverse
-site_url: https://trilliverse.github.io/scut-bdma-wiki/
+site_url: https://trilliverse.github.io/bdma-wiki/
 
 # Repository
-repo_name: trilliverse/scut-bdma-wiki
-repo_url: https://github.com/trilliverse/scut-bdma-wiki
+repo_name: trilliverse/bdma-wiki
+repo_url: https://github.com/trilliverse/bdma-wiki
 edit_uri: edit/main/docs/
 
 # Copyright
@@ -99,12 +99,11 @@ plugins:
       # 本地默认关闭：避免 advisory warning + 省 GitHub API 调用 + 让 mkdocs serve 启动更快
       # CI 中通过 ENABLE_GIT_COMMITTERS=true 打开，配合 secrets.GITHUB_TOKEN，部署时正常抓贡献者
       enabled: !ENV [ENABLE_GIT_COMMITTERS, false]
-      repository: trilliverse/scut-bdma-wiki
+      repository: trilliverse/bdma-wiki
       branch: main
 
 hooks:
   - hooks/navigation.py
-  - hooks/redirects.py
 
 # 正式页面都应出现在导航中，漏写时严格构建会报错。
 validation:

@@ -298,3 +298,46 @@
   .course-index .course-panel[hidden] { display: block; content-visibility: visible; }
   .course-toggle::after, .course-topics, .course-index > p button { display: none; }
 }
+
+/* 模拟试题按行排列选项，窄屏按 A 到 D 的顺序阅读。 */
+.md-typeset .exam-options ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .2em 1em;
+  list-style: none;
+  padding-left: 1.5rem;
+  margin: -.45em 0 1em;
+}
+
+.md-typeset .exam-options ul li {
+  margin: 0;
+  padding: 0;
+}
+
+.md-typeset .exam-question {
+  scroll-margin-top: 7rem;
+}
+
+.md-typeset .exam-question:target {
+  color: var(--md-typeset-a-color);
+  background: var(--md-code-bg-color);
+}
+
+.md-typeset .exam-answer code,
+.md-typeset .exam-key code {
+  background: var(--md-code-bg-color);
+}
+
+.md-typeset .exam-index td:first-child {
+  text-wrap: balance;
+}
+
+.md-typeset .exam-index a {
+  white-space: nowrap;
+}
+
+@media (max-width: 35em) {
+  .md-typeset .exam-options ul {
+    grid-template-columns: 1fr;
+  }
+}

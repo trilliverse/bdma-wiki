@@ -36,7 +36,7 @@
 ## [:material-database-outline: 大数据系统](../bigdata/index.md) { #bigdata }
 
 <!-- --8<-- [start:bigdata] -->
-- **系统与架构** 大数据管理导论、大数据系统规划与设计、云计算技术与架构
+- **系统与架构** [:material-database-outline: 大数据管理导论](../bigdata/bigdata-intro/index.md)、大数据系统规划与设计、云计算技术与架构
 - **数据管理与安全** NoSQL 数据管理技术、数据治理、区块链与隐私计算、大数据安全技术
 <!-- --8<-- [end:bigdata] -->
 

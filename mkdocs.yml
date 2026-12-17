@@ -150,6 +150,9 @@ nav:
           - 期末实战攻略: ds/machine-learning/exam-guide.md
   - 大数据系统:
       - 大数据系统简介: bigdata/index.md
+      - 大数据管理导论:
+          - 课程概览: bigdata/bigdata-intro/index.md
+          - 模拟试题: bigdata/bigdata-intro/exam.md
   - 经济与管理:
       - 经济与管理简介: econ/index.md
       - 计量经济学:

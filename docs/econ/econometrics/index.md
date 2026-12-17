@@ -40,6 +40,6 @@ $$
 
 [经济与管理](../index.md) · [概率与统计](../../about/courses.md#math)
 
-## 参考教材
+## 参考资料
 
-- Wooldridge，《计量经济学导论：现代观点》（*Introductory Econometrics: A Modern Approach*）。笔记按本书前 12 章的顺序整理。
+- Wooldridge，《计量经济学导论：现代观点》（*Introductory Econometrics: A Modern Approach*）．笔记按本书前 12 章的顺序整理．

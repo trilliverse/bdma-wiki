@@ -104,8 +104,8 @@
 
 [返回优化与决策](../index.md)
 
-## 参考教材
+## 参考资料
 
-- 运筹学教材编写组，《运筹学》，清华大学出版社。
-- 胡运权主编，《运筹学教程》，清华大学出版社。
-- Hillier & Lieberman，*Introduction to Operations Research*，McGraw-Hill。
+- 运筹学教材编写组，《运筹学》，清华大学出版社．
+- 胡运权主编，《运筹学教程》，清华大学出版社．
+- Hillier & Lieberman，*Introduction to Operations Research*，McGraw-Hill．

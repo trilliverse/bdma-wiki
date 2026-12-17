@@ -30,6 +30,6 @@ $$
 
 线性规划及其求解方法见[运筹学](../operations-research/index.md)。梯度方法和牛顿法也常用于机器学习中的参数估计。
 
-## 参考教材
+## 参考资料
 
-- Chong & Żak，《最优化导论》（*An Introduction to Optimization*）。
+- Chong & Żak，《最优化导论》（*An Introduction to Optimization*）．

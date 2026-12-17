@@ -125,10 +125,10 @@ nav:
   - 优化与决策:
       - 优化与决策简介: opt/index.md
       - 运筹学:
-          - 运筹学概览: opt/operations-research/index.md
+          - 课程概览: opt/operations-research/index.md
           - 线性规划与单纯形法: opt/operations-research/linear-programming.md
       - 最优化理论与方法:
-          - 最优化理论与方法概览: opt/optimization/index.md
+          - 课程概览: opt/optimization/index.md
           - 数学预备知识: opt/optimization/math-preliminaries.md
           - 无约束优化的最优性条件: opt/optimization/optimality-conditions.md
           - 一维搜索方法: opt/optimization/line-search.md
@@ -150,10 +150,13 @@ nav:
           - 期末实战攻略: ds/machine-learning/exam-guide.md
   - 大数据系统:
       - 大数据系统简介: bigdata/index.md
+      - 大数据管理导论:
+          - 课程概览: bigdata/bigdata-intro/index.md
+          - 模拟试题: bigdata/bigdata-intro/exam.md
   - 经济与管理:
       - 经济与管理简介: econ/index.md
       - 计量经济学:
-          - 计量经济学概览: econ/econometrics/index.md
+          - 课程概览: econ/econometrics/index.md
           - 计量经济学的性质与经济数据: econ/econometrics/nature-and-data.md
           - 简单回归模型: econ/econometrics/simple-regression.md
           - 多元回归分析：估计: econ/econometrics/multiple-regression-estimation.md

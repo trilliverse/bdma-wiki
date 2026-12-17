@@ -120,10 +120,9 @@
 }
 
 .course-notes {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: .6em 1.35em;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .6em 1em;
   margin-bottom: 1.2em;
   padding: .9em 1em;
   border-radius: .35em;
@@ -132,41 +131,66 @@
   font-size: .94em;
 }
 
+.course-notes > div {
+  display: flex;
+  grid-column: 1 / -1;
+}
+
 .course-notes a {
-  white-space: nowrap;
+  justify-self: start;
+  overflow-wrap: anywhere;
   font-weight: 500;
 }
 
 .md-typeset .course-index h2:has(.course-toggle) {
+  position: relative;
+  display: grid;
+  grid-template-columns: 2.15em 6em minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .85em;
   margin: 0;
-  padding: 0;
+  padding: .85em .65em;
   border-bottom: none;
   font-size: 1em;
+  font-weight: 600;
+  border-radius: .25em;
+  transition: background-color .15s;
 }
 
-.course-toggle + .headerlink {
+.course-intro + .headerlink {
   display: none;
 }
 
+/* 整行都能展开，学科名称单独链接到简介。 */
 .course-toggle {
   display: grid;
-  grid-template-columns: 2.15em 6em 1fr auto;
-  align-items: center;
-  gap: .85em;
-  width: 100%;
-  padding: .85em .65em;
-  text-align: left;
-  font-weight: 600;
-  border-radius: .25em;
   cursor: pointer;
-  transition: background-color .15s;
+}
+
+.course-toggle::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.md-typeset .course-intro {
+  position: relative;
+  z-index: 1;
+  justify-self: start;
+  color: inherit;
+}
+
+.md-typeset .course-intro:is(:hover, :focus-visible) {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: .2em;
 }
 
 .md-typeset .course-panel + h2 {
   border-top: var(--course-line);
 }
 
-.course-toggle:is(:hover, :focus-visible, [aria-expanded="true"]) {
+.course-index h2:has(.course-toggle:is(:hover, :focus-visible, [aria-expanded="true"])) {
   background: var(--md-code-bg-color);
 }
 
@@ -186,7 +210,7 @@
   transform: rotate(225deg);
 }
 
-.md-typeset .course-toggle .twemoji {
+.md-typeset .course-index h2 > .twemoji {
   display: grid;
   place-items: center;
   width: 2.15em;
@@ -203,7 +227,7 @@
 .course-index #bigdata { --subject: #267da6; }
 .course-index #econ { --subject: #b35167; }
 
-[data-md-color-scheme="slate"] .course-toggle .twemoji {
+[data-md-color-scheme="slate"] .course-index h2 > .twemoji {
   color: color-mix(in srgb, var(--subject) 60%, white);
 }
 
@@ -214,7 +238,7 @@
 }
 
 .md-typeset .course-panel:not([hidden]) {
-  padding: .25em 1em 1.2em 3.8em;
+  padding: .25em 1em .25em 3.8em;
   font-size: .95em;
 }
 
@@ -252,12 +276,9 @@
 
 @media (max-width: 44em) {
   .course-notes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: .45em .85em;
     font-size: .88em;
-  }
-
-  .course-notes > span {
-    flex-basis: 100%;
   }
 
   .md-typeset .course-index > p {
@@ -265,17 +286,17 @@
     font-size: .82em;
   }
 
-  .course-toggle {
+  .md-typeset .course-index h2:has(.course-toggle) {
     grid-template-columns: auto 1fr auto;
     gap: .2em .75em;
     padding: .8em .3em;
   }
 
-  .course-toggle .twemoji, .course-toggle::after {
+  .course-index h2 > .twemoji, .course-toggle {
     grid-row: 1 / 3;
   }
 
-  .course-toggle::after {
+  .course-toggle {
     grid-column: 3;
   }
 
@@ -296,5 +317,48 @@
 
 @media print {
   .course-index .course-panel[hidden] { display: block; content-visibility: visible; }
-  .course-toggle::after, .course-topics, .course-index > p button { display: none; }
+  .course-toggle, .course-topics, .course-notes, .course-index > p button { display: none; }
+}
+
+/* 模拟试题按行排列选项，窄屏按 A 到 D 的顺序阅读。 */
+.md-typeset .exam-options ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .2em 1em;
+  list-style: none;
+  padding-left: 1.5rem;
+  margin: -.45em 0 1em;
+}
+
+.md-typeset .exam-options ul li {
+  margin: 0;
+  padding: 0;
+}
+
+.md-typeset .exam-question {
+  scroll-margin-top: 7rem;
+}
+
+.md-typeset .exam-question:target {
+  color: var(--md-typeset-a-color);
+  background: var(--md-code-bg-color);
+}
+
+.md-typeset .exam-answer code,
+.md-typeset .exam-key code {
+  background: var(--md-code-bg-color);
+}
+
+.md-typeset .exam-index td:first-child {
+  text-wrap: balance;
+}
+
+.md-typeset .exam-index a {
+  white-space: nowrap;
+}
+
+@media (max-width: 35em) {
+  .md-typeset .exam-options ul {
+    grid-template-columns: 1fr;
+  }
 }

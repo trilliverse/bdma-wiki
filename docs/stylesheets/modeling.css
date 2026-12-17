@@ -1,0 +1,149 @@
+/* 课程内的数学演示沿用正文配色，图例的线型与图中曲线一致。 */
+.md-typeset .model-figure {
+  --blue: #245ec2;
+  --teal: #007c73;
+  --orange: #bc4a20;
+  --muted: #78849a;
+  --rule: var(--md-default-fg-color--lightest);
+  border: 1px solid var(--rule);
+  border-radius: .35rem;
+  margin: 1.25em 0;
+  padding: .75rem;
+  font-size: .7rem;
+  font-variant-numeric: tabular-nums;
+  break-inside: avoid;
+  scroll-margin-top: 6rem;
+}
+
+[data-md-color-scheme="slate"] .md-typeset [data-model] {
+  --blue: #91b6ff;
+  --teal: #58d6c4;
+  --orange: #ffa477;
+  --muted: #aab4c8;
+}
+
+.model-heading, .model-controls, .model-controls label, .model-steps, .model-key {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+}
+
+.model-heading {
+  justify-content: space-between;
+  font-size: .77rem;
+}
+
+[data-model] button {
+  color: var(--blue);
+  border: 1px solid var(--rule);
+  border-radius: .25rem;
+  padding: 0 .5rem;
+  min-height: 1.65rem;
+  font-size: .67rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+[data-model] button:disabled { opacity: .4; cursor: default; }
+[data-model] button:enabled:hover { background: var(--md-code-bg-color); }
+[data-model] :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+
+.model-controls {
+  flex-wrap: wrap;
+  margin: .55rem 0;
+  padding: .5rem .55rem;
+  background: var(--md-code-bg-color);
+  border-radius: .25rem;
+}
+
+.model-controls label {
+  gap: .35rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.model-controls input { accent-color: var(--blue); margin: 0; cursor: pointer; }
+.model-controls input[type="range"] { width: 4rem; flex: 1; min-width: 2rem; min-height: 1.35rem; }
+.model-range { flex: 1 1 11rem; }
+.model-range span { min-width: 3ch; color: var(--blue); text-align: right; }
+.model-steps { flex: 1 1 15rem; }
+.model-steps button { min-width: 1.65rem; font-size: .88rem; background: var(--md-default-bg-color); }
+.model-steps .model-range { flex: 1; }
+
+.model-plot svg {
+  display: block;
+  width: 100%;
+  max-width: 28rem;
+  margin: .45em auto;
+  font: 15px sans-serif;
+  fill: currentColor;
+}
+
+[data-model] .blue { color: var(--blue); }
+[data-model] .teal { color: var(--teal); }
+[data-model] .orange { color: var(--orange); }
+[data-model] .muted, [data-model] .guide { color: var(--muted); }
+.model-plot .axis { stroke: var(--muted); }
+.model-plot .grid { stroke: var(--rule); }
+.model-plot .trace, .model-plot .edge {
+  stroke: currentColor;
+  stroke-linejoin: round;
+  fill: none;
+  stroke-width: 2.6;
+}
+.model-plot .guide { stroke-width: 1.5; stroke-dasharray: 4 4; }
+.model-plot .dashed { stroke-dasharray: 8 4; }
+.model-plot .dotted { stroke-dasharray: 2 5; stroke-linecap: round; }
+.model-plot .dot { fill: currentColor; stroke: var(--md-default-bg-color); stroke-width: 1.4; }
+
+.model-key {
+  justify-content: center;
+  flex-wrap: wrap;
+  font-size: .65rem;
+  gap: .25rem .8rem;
+}
+.model-key span::before {
+  display: inline-block;
+  content: "";
+  width: 1.2rem;
+  margin-right: .25rem;
+  vertical-align: middle;
+  border-top: 2px solid;
+}
+.model-key .dashed::before { border-top-style: dashed; }
+.model-key .dotted::before { border-top: 3px dotted; }
+.model-caption { border-top: 1px solid var(--rule); padding-top: .55rem; margin-top: .6rem; }
+
+.network { text-anchor: middle; font-size: 18px; font-weight: 600; }
+.network .muted .edge { stroke-width: 1.7; }
+.network .virtual { stroke-dasharray: 6 5; }
+.network .edge-label {
+  stroke: var(--md-default-bg-color);
+  stroke-width: 7;
+  paint-order: stroke;
+  stroke-linejoin: round;
+  fill: currentColor;
+}
+.network .vertex circle {
+  fill: color-mix(in srgb, currentColor 10%, var(--md-default-bg-color));
+  stroke: currentColor;
+  stroke-width: 2;
+}
+.network .vertex-value { font-size: 16px; }
+.network .vertex.muted text, .network .edge-label.muted { fill: var(--md-default-fg-color); }
+
+.model-rank { display: grid; grid-template-columns: 2fr 1fr; gap: .7rem; align-items: center; }
+.model-bars { display: grid; gap: .28rem; }
+.model-bars div { display: flex; align-items: center; gap: .35rem; }
+.model-bars span { flex: 1; background: var(--rule); }
+.model-bars i { display: block; height: .34rem; background: var(--blue); }
+@media (max-width: 38em) {
+  .md-typeset .model-figure { padding: .5rem; }
+  .model-rank { grid-template-columns: 1fr; }
+  .model-bars { grid-template-columns: repeat(2, 1fr); column-gap: .8rem; }
+  .model-plot svg { font-size: 18px; }
+  .model-steps { gap: .3rem; }
+}
+@media print {
+  [data-model] button { display: none; }
+}

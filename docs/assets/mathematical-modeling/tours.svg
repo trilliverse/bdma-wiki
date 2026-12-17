@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 226" role="img" aria-labelledby="title desc">
+  <title id="title">旅行商问题的子回路与完整回路</title>
+  <desc id="desc">左边一和二、三和四各成一圈，右边按一、二、三、四的顺序走一圈回到一。</desc>
+  <defs>
+    <marker id="red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path fill="#bd5042" d="M0 0 10 5 0 10Z"/>
+    </marker>
+    <marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path fill="#255bbc" d="M0 0 10 5 0 10Z"/>
+    </marker>
+    <g id="cities" font-family="sans-serif" font-size="20" text-anchor="middle">
+      <g fill="white" stroke="currentColor" stroke-width="2">
+        <circle cx="62" cy="53" r="19"/><circle cx="208" cy="53" r="19"/>
+        <circle cx="208" cy="144" r="19"/><circle cx="62" cy="144" r="19"/>
+      </g>
+      <g fill="#192e49">
+        <text x="62" y="60">1</text><text x="208" y="60">2</text>
+        <text x="208" y="151">3</text><text x="62" y="151">4</text>
+      </g>
+    </g>
+  </defs>
+  <rect width="270" height="226" rx="10" fill="#fdf3f1"/>
+  <rect x="290" width="270" height="226" rx="10" fill="#edf4ff"/>
+  <g fill="none" stroke-width="3" stroke="#bd5042" marker-end="url(#red)">
+    <path d="M79 41 Q135 7 190 41"/><path d="M191 65 Q135 99 80 65"/>
+    <path d="M79 132 Q135 98 190 132"/><path d="M191 156 Q135 190 80 156"/>
+  </g>
+  <use href="#cities" color="#bd5042"/>
+  <g transform="translate(290)">
+    <g fill="none" stroke-width="3" stroke="#255bbc" marker-end="url(#blue)">
+      <path d="M82 53 H186"/><path d="M208 73 V122"/>
+      <path d="M188 144 H84"/><path d="M62 124 V75"/>
+    </g>
+    <use href="#cities" color="#255bbc"/>
+  </g>
+  <g font-family="sans-serif" font-size="18" text-anchor="middle">
+    <text x="135" y="208" fill="#97382f">两个独立的子回路</text>
+    <text x="425" y="208" fill="#1c4893">一条完整回路</text>
+  </g>
+</svg>

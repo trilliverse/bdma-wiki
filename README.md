@@ -14,6 +14,7 @@
 
 ## 最近更新
 
+- 2026-12-17　[数学建模与优化](docs/opt/mathematical-modeling/index.md)新增第 3–10 章笔记，并为部分知识点提供交互演示．
 - 2026-12-17　[大数据管理导论](docs/bigdata/bigdata-intro/index.md)新增两套[模拟试题](docs/bigdata/bigdata-intro/exam.md)（2023 A、2023 B），附参考答案与简析．
 - 2026-12-17　[机器学习](docs/ds/machine-learning/index.md)新增第 1–8 章笔记、[计算练习](docs/ds/machine-learning/practice-calculations.md)、[公式速查](docs/ds/machine-learning/cheatsheet.md)和[期末实战攻略](docs/ds/machine-learning/exam-guide.md)．
 - 2026-06-16　[计量经济学](docs/econ/econometrics/index.md)新增 12 章笔记和 [Stata 命令速查](docs/econ/econometrics/stata-reference.md)．

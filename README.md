@@ -6,7 +6,7 @@
 
 ## 内容
 
-**BDMA**（Big Data Management & Applications，大数据管理与应用）是隶属于管理科学与工程类的交叉学科本科专业（专业代码: 120108T）．本专业以**数学**、**计算机科学**和**数据科学**为技术方法底座，聚焦大规模数据的治理、智能分析与系统构建，致力于通过前沿的数据工程与算法技术驱动管理洞察与智能决策．
+**BDMA**（Big Data Management & Applications，**大数据管理与应用**）是隶属于管理科学与工程类的交叉学科本科专业（专业代码: 120108T）．本专业以**数学**、**计算机科学**和**数据科学**为技术方法底座，聚焦大规模数据的治理、智能分析与系统构建，致力于通过前沿的数据工程与算法技术驱动管理洞察与智能决策．
 
 **BDMA Wiki** 是由华南理工大学学生发起的大数据管理与应用专业知识社区．我们整理了相关课程的知识笔记、定理推导、模拟试题等内容，大家可以从[课程总览](https://trilliverse.github.io/bdma-wiki/about/courses/)按学科查找所需的资料，供学习和复习时查阅．
 
@@ -14,6 +14,8 @@
 
 ## 最近更新
 
+- 2026-12-17　[大数据管理导论](docs/bigdata/bigdata-intro/index.md)新增两套[模拟试题](docs/bigdata/bigdata-intro/exam.md)（2023 A、2023 B），附参考答案与简析．
+- 2026-12-17　[机器学习](docs/ds/machine-learning/index.md)新增第 1–8 章笔记、[计算练习](docs/ds/machine-learning/practice-calculations.md)、[公式速查](docs/ds/machine-learning/cheatsheet.md)和[期末实战攻略](docs/ds/machine-learning/exam-guide.md)．
 - 2026-06-16　[计量经济学](docs/econ/econometrics/index.md)新增 12 章笔记和 [Stata 命令速查](docs/econ/econometrics/stata-reference.md)．
 - 2026-06-11　[运筹学](docs/opt/operations-research/index.md)新增[线性规划与单纯形法](docs/opt/operations-research/linear-programming.md)．
 - 2026-06-10　[最优化理论与方法](docs/opt/optimization/index.md)新增[梯度方法](docs/opt/optimization/gradient-methods.md)、[牛顿法](docs/opt/optimization/newton-method.md)等五篇笔记．

@@ -1,9 +1,9 @@
 # Stata 常用命令速查
 
-配套本课实证分析的 Stata 命令速查，按"数据管理 → 描述统计 → 回归建模 → 诊断检验 → 面板 → 时间序列 → 工具"分组。命令与各章方法的对应关系：`regress`↔[多元回归](multiple-regression-estimation.md)、`, robust`↔[异方差稳健](heteroskedasticity.md)、`estat hettest`↔[异方差检验](heteroskedasticity.md)、`xtreg`↔面板、`dfuller`↔[单位根](ts-asymptotics.md)。
+配套本课实证分析的 Stata 命令速查，按「数据管理 → 描述统计 → 回归建模 → 诊断检验 → 面板 → 时间序列 → 工具」分组．命令与各章方法的对应关系：`regress`↔[多元回归](multiple-regression-estimation.md)、`, robust`↔[异方差稳健](heteroskedasticity.md)、`estat hettest`↔[异方差检验](heteroskedasticity.md)、`xtreg`↔面板、`dfuller`↔[单位根](ts-asymptotics.md)．
 
 !!! tip "通用语法"
-    多数估计命令形如 `命令 因变量 自变量1 自变量2 ..., 选项`。`i.var` 生成虚拟变量、`c.var` 视作连续、`##` 生成交互（含主效应），如 `reg y i.treat##c.time`。回归后可接 `estat` 系列做事后诊断。
+    多数估计命令形如 `命令 因变量 自变量1 自变量2 ..., 选项`．`i.var` 生成虚拟变量、`c.var` 视作连续、`##` 生成交互（含主效应），如 `reg y i.treat##c.time`．回归后可接 `estat` 系列做事后诊断．
 
 ## 一、数据处理与管理
 
@@ -87,4 +87,4 @@
 | 条件语句 | `if` | `sum income if age > 30` |
 
 !!! note "时间序列算子"
-    `tsset` / `xtset` 后可用时间算子简化滞后与差分：`L.x`（一阶滞后 $x_{t-1}$）、`L2.x`（二阶滞后）、`D.x`（一阶差分 $\Delta x$）、`F.x`（超前）。例：`reg y L.y x` 即含滞后因变量的回归。
+    `tsset` / `xtset` 后可用时间算子简化滞后与差分：`L.x`（一阶滞后 $x_{t-1}$）、`L2.x`（二阶滞后）、`D.x`（一阶差分 $\Delta x$）、`F.x`（超前）．例：`reg y L.y x` 即含滞后因变量的回归．

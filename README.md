@@ -79,4 +79,8 @@ uv run --locked python scripts/check_site.py
 
 本项目受 [OI Wiki](https://oi-wiki.org/) 和 [CS 自学指南](https://csdiy.wiki/) 的启发，在编写过程中参考了诸多资料，在此一并致谢．
 
-非常感谢一起完善 BDMA Wiki 的小伙伴们，祝君学业有成，前程似锦！
+非常感谢一起完善 **BDMA Wiki** 的[小伙伴们](https://github.com/trilliverse/bdma-wiki/graphs/contributors)！
+
+[![BDMA Wiki 贡献者头像](https://contrib.rocks/image?repo=trilliverse/bdma-wiki)](https://github.com/trilliverse/bdma-wiki/graphs/contributors)
+
+祝君学业有成，前程似锦！

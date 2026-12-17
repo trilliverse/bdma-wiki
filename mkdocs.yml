@@ -104,6 +104,7 @@ plugins:
 
 hooks:
   - hooks/navigation.py
+  - hooks/contributors.py
 
 # 正式页面都应出现在导航中，漏写时严格构建会报错。
 validation:

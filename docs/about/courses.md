@@ -22,7 +22,7 @@
 
 <!-- --8<-- [start:opt] -->
 - **运筹与决策** [:material-vector-polyline: 运筹学](../opt/operations-research/index.md)、博弈论基础
-- **建模与优化** [:material-chart-bell-curve: 最优化理论与方法](../opt/optimization/index.md)、数学建模与优化
+- **建模与优化** [:material-chart-bell-curve: 最优化理论与方法](../opt/optimization/index.md)、[:material-function-variant: 数学建模与优化](../opt/mathematical-modeling/index.md)
 <!-- --8<-- [end:opt] -->
 
 ## [:material-chart-box-outline: 数据科学](../ds/index.md) { #ds }

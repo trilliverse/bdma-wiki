@@ -362,3 +362,9 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* 例题中的数据表按内容分配列宽，便于在窄屏上对照各列． */
+.md-typeset .admonition.example.compact table:not([class]) :is(th, td) {
+  min-width: 0;
+  padding: .5em .45em;
+}

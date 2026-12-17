@@ -18,6 +18,8 @@ window.MathJax = {
 };
 
 document$.subscribe(() => {
+  // 首次载入由 MathJax 自动排版，输出组件就绪后再处理即时导航。
+  if (!MathJax.startup?.output) return;
   MathJax.startup.output.clearCache();
   MathJax.typesetClear();
   MathJax.texReset();

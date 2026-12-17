@@ -77,9 +77,11 @@ markdown_extensions:
 # 站点级 CSS / JS
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/modeling.css
 
 extra_javascript:
   - javascripts/courses.js
+  - javascripts/modeling.js
   - javascripts/mathjax-config.js
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 
@@ -135,6 +137,16 @@ nav:
           - 一维搜索方法: opt/optimization/line-search.md
           - 梯度方法: opt/optimization/gradient-methods.md
           - 牛顿法: opt/optimization/newton-method.md
+      - 数学建模与优化:
+          - 课程概览: opt/mathematical-modeling/index.md
+          - 线性代数模型: opt/mathematical-modeling/linear-algebra.md
+          - 线性规划与整数规划模型: opt/mathematical-modeling/linear-programming.md
+          - 非线性规划与多目标规划模型: opt/mathematical-modeling/nonlinear-programming.md
+          - 图论模型: opt/mathematical-modeling/graph-theory.md
+          - 插值与拟合: opt/mathematical-modeling/interpolation-and-fitting.md
+          - 常微分方程与差分方程: opt/mathematical-modeling/differential-and-difference-equations.md
+          - 数据的统计分析方法: opt/mathematical-modeling/statistics.md
+          - 回归分析: opt/mathematical-modeling/regression.md
   - 数据科学:
       - 数据科学简介: ds/index.md
       - 机器学习:

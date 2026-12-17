@@ -2,7 +2,7 @@
 
 <div class="course-index" markdown>
 
-课程按学科整理，欢迎大家[一起补充](contribution.md#new-course)。
+课程按学科整理，欢迎大家[一起补充](contribution.md#new-course)．
 
 ## [:material-sigma: 数学](../math/index.md) { #math }
 
@@ -29,7 +29,7 @@
 
 <!-- --8<-- [start:ds] -->
 - **数据分析** 数据挖掘、数据可视化分析、社会网络分析、时间序列预测
-- **学习算法** [机器学习](../ds/machine-learning/index.md)、深度学习、图神经网络、强化学习
+- **学习算法** [:material-brain: 机器学习](../ds/machine-learning/index.md)、深度学习、图神经网络、强化学习
 - **生成式人工智能** 大模型与 GenAI、大语言模型和提示工程
 <!-- --8<-- [end:ds] -->
 

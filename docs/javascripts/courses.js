@@ -1,27 +1,27 @@
-// 课程名、方向和笔记入口只维护在 courses.md，关闭脚本时仍是完整的课程列表。
+// 课程名、方向和资料入口只维护在 courses.md，关闭脚本时仍是完整的课程列表。
 document$.subscribe(() => {
   const index = document.querySelector(".course-index")
   if (!index || index.querySelector(".course-toggle")) return
 
   const notes = document.createElement("div")
   notes.className = "course-notes"
-  const label = document.createElement("span")
-  label.textContent = "已有笔记"
-  notes.append(label)
   const links = Array.from(index.querySelectorAll("li a"), a => a.cloneNode(true))
-  const shortcuts = 3
-  notes.append(...links.slice(0, shortcuts))
-  if (links.length > shortcuts) {
+  const label = document.createElement("div")
+  label.textContent = `已有资料 · ${links.length} 门`
+  notes.append(label, ...links)
+  // 桌面端两行、手机端三行，更多课程按需展开。
+  const extra = links.slice(6)
+  if (extra.length) {
     const more = document.createElement("button")
     more.type = "button"
     function showMore(open) {
       more.setAttribute("aria-expanded", String(open))
-      more.textContent = open ? "收起" : `另有 ${links.length - shortcuts} 门`
-      for (const link of links.slice(shortcuts)) link.hidden = !open
+      more.textContent = open ? "收起" : `展开其余 ${extra.length} 门`
+      for (const link of extra) link.hidden = !open
     }
     showMore(false)
     more.addEventListener("click", () => showMore(more.getAttribute("aria-expanded") !== "true"))
-    notes.append(...links.slice(shortcuts), more)
+    label.append(more)
   }
   if (links.length) index.prepend(notes)
 
@@ -58,12 +58,15 @@ document$.subscribe(() => {
     button.className = "course-toggle"
     button.setAttribute("aria-controls", panel.id)
     const name = intro.textContent.trim()
-    button.setAttribute("aria-label", name)
-    button.append(...intro.childNodes, topics)
-    intro.replaceWith(button)
-    intro.textContent = name + "简介 →"
+    button.setAttribute("aria-label", name + "课程列表")
+    const icon = intro.querySelector(".twemoji")
+    if (icon) heading.prepend(icon)
+    intro.className = "course-intro"
+    intro.title = name + "简介"
+    intro.setAttribute("aria-label", intro.title)
+    heading.append(topics, button)
     heading.after(panel)
-    panel.append(list, intro)
+    panel.append(list)
 
     buttons.push(button)
     setOpen(button, false)

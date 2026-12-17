@@ -32,4 +32,4 @@
 
 合并时选择 **Create a merge commit**。GitHub 会保留分支上各次提交的作者和原始提交哈希，另建一条合并记录。代改时避免用 `amend`、`rebase` 或强制推送改写他人的提交。详见 [GitHub 的 PR 合并方式](https://docs.github.com/en/pull-requests/reference/pull-request-merges)。
 
-合入 `main` 后，维护者决定何时发布。在 GitHub Actions 中选择 [deploy](https://github.com/trilliverse/bdma-wiki/actions/workflows/deploy.yml)，从 `main` 手动运行，发布后检查本次改动涉及的页面。
+合入 `main` 后，维护者决定何时发布。在 GitHub Actions 中选择 [Deploy Wiki](https://github.com/trilliverse/bdma-wiki/actions/workflows/deploy.yml)，从 `main` 手动运行，发布后检查本次改动涉及的页面。

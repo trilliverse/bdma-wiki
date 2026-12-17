@@ -1,6 +1,6 @@
 # 欢迎来到 BDMA Wiki！
 
-[![deploy](https://github.com/trilliverse/bdma-wiki/actions/workflows/deploy.yml/badge.svg)](https://github.com/trilliverse/bdma-wiki/actions/workflows/deploy.yml)
+[![Deploy Wiki](https://github.com/trilliverse/bdma-wiki/actions/workflows/deploy.yml/badge.svg)](https://github.com/trilliverse/bdma-wiki/actions/workflows/deploy.yml)
 
 **[在线阅读](https://trilliverse.github.io/bdma-wiki/)** · [课程总览](https://trilliverse.github.io/bdma-wiki/about/courses/) · [如何参与](https://trilliverse.github.io/bdma-wiki/about/contribution/) · [反馈问题](https://github.com/trilliverse/bdma-wiki/issues)
 
@@ -67,7 +67,7 @@ uv run --locked python scripts/check_site.py
 
 ## 发布
 
-合入 `main` 的改动会在下次发布时上线．维护者在 [deploy](https://github.com/trilliverse/bdma-wiki/actions/workflows/deploy.yml) 中选择「Run workflow」，从 `main` 手动发布．审核与合并流程见[维护者协作约定](.github/MAINTAINING.md)．
+合入 `main` 的改动会在下次发布时上线．维护者在 [Deploy Wiki](https://github.com/trilliverse/bdma-wiki/actions/workflows/deploy.yml) 中选择「Run workflow」，从 `main` 手动发布．审核与合并流程见[维护者协作约定](.github/MAINTAINING.md)．
 
 ## 许可
 

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="462" viewBox="0 0 540 462" role="img" aria-labelledby="title desc">
+  <title id="title">学院、专业与教师的实体联系图</title>
+  <desc id="desc">学院开设多个专业，专业和教师之间为多对多的授课联系．授课联系具有总学时属性．</desc>
+  <rect width="540" height="462" rx="14" fill="#f5f8fb"/>
+  <g stroke="#516e82" stroke-width="2" fill="none">
+    <path d="M75 51H465 M75 231H465 M75 411H465 M270 51V411 M270 321H465"/>
+  </g>
+  <g fill="#e0efff" stroke="#4275a8" stroke-width="2">
+    <rect x="209" y="23" width="122" height="56"/>
+    <rect x="209" y="203" width="122" height="56"/>
+    <rect x="209" y="383" width="122" height="56"/>
+    <path d="M270 105L334 141L270 177L206 141Z M270 285L334 321L270 357L206 321Z" fill="#12645e" stroke="#12645e"/>
+  </g>
+  <g fill="#fff" stroke="#829aad" stroke-width="1.6">
+    <ellipse cx="75" cy="51" rx="62" ry="28"/>
+    <ellipse cx="75" cy="231" rx="62" ry="28"/>
+    <ellipse cx="75" cy="411" rx="62" ry="28"/>
+    <ellipse cx="465" cy="51" rx="62" ry="28"/>
+    <ellipse cx="465" cy="231" rx="62" ry="28"/>
+    <ellipse cx="465" cy="321" rx="62" ry="28"/>
+    <ellipse cx="465" cy="411" rx="62" ry="28"/>
+  </g>
+  <g text-anchor="middle" font-family="sans-serif" font-size="23" fill="#1c384f">
+    <text x="75" y="59">学院号</text>
+    <text x="75" y="239">专业号</text>
+    <text x="75" y="419">教师号</text>
+    <path d="M40 64H110 M40 244H110 M40 424H110" stroke="#1c384f" stroke-width="1.7"/>
+    <text x="465" y="59">学院名</text>
+    <text x="465" y="239">专业名</text>
+    <text x="465" y="329">总学时</text>
+    <text x="465" y="419">姓名</text>
+    <text x="270" y="59" font-weight="bold">学院</text>
+    <text x="270" y="239" font-weight="bold">专业</text>
+    <text x="270" y="419" font-weight="bold">教师</text>
+    <text x="270" y="149" fill="#fff">开设</text>
+    <text x="270" y="329" fill="#fff">授课</text>
+    <text x="250" y="102">1</text>
+    <text x="250" y="195" font-style="italic">n</text>
+    <text x="250" y="282" font-style="italic">m</text>
+    <text x="250" y="375" font-style="italic">n</text>
+  </g>
+</svg>

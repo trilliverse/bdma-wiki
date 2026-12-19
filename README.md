@@ -14,6 +14,7 @@
 
 ## 最近更新
 
+- 2026-12-19　[数据库原理与应用](https://trilliverse.github.io/bdma-wiki/cs/database/)新增第 1–7、11、12 章笔记和[期末复习]建议．
 - 2026-12-17　[数学建模与优化](https://trilliverse.github.io/bdma-wiki/opt/mathematical-modeling/)新增第 3–10 章笔记，并为部分知识点提供交互演示．
 - 2026-12-17　[大数据管理导论](https://trilliverse.github.io/bdma-wiki/bigdata/bigdata-intro/)新增两套[模拟试题](https://trilliverse.github.io/bdma-wiki/bigdata/bigdata-intro/exam/)（2023 A、2023 B），附参考答案与简析．
 - 2026-12-17　[机器学习](https://trilliverse.github.io/bdma-wiki/ds/machine-learning/)新增第 1–8 章笔记、[计算练习](https://trilliverse.github.io/bdma-wiki/ds/machine-learning/practice-calculations/)、[公式速查](https://trilliverse.github.io/bdma-wiki/ds/machine-learning/cheatsheet/)和[期末实战攻略](https://trilliverse.github.io/bdma-wiki/ds/machine-learning/exam-guide/)．
@@ -80,11 +81,9 @@ uv run --locked python scripts/check_site.py
 
 本项目受 [OI Wiki](https://oi-wiki.org/) 和 [CS 自学指南](https://csdiy.wiki/) 的启发，在编写过程中参考了诸多资料，在此一并致谢．
 
-非常感谢一起完善 **BDMA Wiki** 的[小伙伴们](https://github.com/trilliverse/bdma-wiki/graphs/contributors)！
+非常感谢一起完善 **BDMA Wiki** 的[小伙伴们](https://github.com/trilliverse/bdma-wiki/graphs/contributors)！祝君学业有成，前程似锦！
 
 [![BDMA Wiki 贡献者头像](https://contrib.rocks/image?repo=trilliverse/bdma-wiki)](https://github.com/trilliverse/bdma-wiki/graphs/contributors)
-
-祝君学业有成，前程似锦！
 
 ## Star History
 

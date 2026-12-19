@@ -126,6 +126,18 @@ nav:
       - 数学简介: math/index.md
   - 计算机科学:
       - 计算机科学简介: cs/index.md
+      - 数据库原理与应用:
+          - 课程概览: cs/database/index.md
+          - 绪论: cs/database/introduction.md
+          - 关系模型: cs/database/relational-model.md
+          - 关系数据库标准语言 SQL: cs/database/sql.md
+          - 数据库安全性: cs/database/security.md
+          - 数据库完整性: cs/database/integrity.md
+          - 关系数据理论: cs/database/normalization.md
+          - 数据库设计: cs/database/design.md
+          - 数据库恢复技术: cs/database/recovery.md
+          - 并发控制: cs/database/concurrency.md
+          - 期末复习: cs/database/exam-guide.md
   - 优化与决策:
       - 优化与决策简介: opt/index.md
       - 运筹学:

@@ -3,6 +3,8 @@
 import json
 import logging
 import os
+import subprocess
+import sys
 from html.parser import HTMLParser
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -116,6 +118,8 @@ def main():
     logging.basicConfig(level=logging.WARNING, format="%(levelname)s %(message)s")
     os.environ["ENABLE_GIT_COMMITTERS"] = "false"
     os.environ["NO_MKDOCS_2_WARNING"] = "true"
+    # 正式构建才访问 GitHub，PR 检查使用离线数据验证页脚署名。
+    subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests"], check=True)
     with TemporaryDirectory(prefix="bdma-check-") as site_dir:
         config = load_config(strict=True, site_dir=site_dir)
         config.plugins.on_startup(command="build", dirty=False)

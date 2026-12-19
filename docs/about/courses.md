@@ -15,7 +15,7 @@
 
 <!-- --8<-- [start:cs] -->
 - **程序设计** 高级语言程序设计（C++）、高级语言程序设计（Java）、Python 数据分析、数据采集与流程自动化
-- **计算机基础** 数据结构、数据库原理与应用、计算机网络
+- **计算机基础** 数据结构、[:material-database: 数据库原理与应用](../cs/database/index.md)、计算机网络
 <!-- --8<-- [end:cs] -->
 
 ## [:material-graph-outline: 优化与决策](../opt/index.md) { #opt }

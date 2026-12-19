@@ -61,6 +61,10 @@ uv run --locked python scripts/check_site.py
 
 大家可以在 PR 中讨论修改意见．需要补充内容时，继续向原分支提交并推送即可，原 PR 会一并更新．维护者审核并合并后，改动会在下一次发布时出现在网站上．
 
+页面底部会按首次修改该页的时间列出贡献者．在本地提交时，请使用已关联 GitHub 账号的邮箱．如果不想公开个人邮箱，可以使用 [GitHub 提供的 `noreply` 地址](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address)．
+
+多人一起整理笔记时，建议各自提交负责的部分，并在 PR 中说明分工．如果大家共同完成同一篇笔记，可以在合并前和维护者核对共同署名．
+
 ## 许可与致谢
 
 本站原创笔记采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 协议．感谢每一位指出问题、补充笔记和参与讨论的同学．

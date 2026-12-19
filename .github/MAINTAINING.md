@@ -16,7 +16,7 @@
 2. 涉及推导、观点或大段改写时，先与作者讨论。错字、断链等小问题可以在有权限时直接修正。
 3. 合并前复查最新提交，确认讨论已解决，预览受影响的页面，并等 `Wiki validation` 检查通过。
 
-在仓库根目录运行 `uv run --locked python scripts/check_site.py` 即可复现 [PR 检查](workflows/check.yml)。脚本在临时目录严格构建网站，核对站内链接、锚点、课程清单、搜索索引和站点地图。
+在仓库根目录运行 `uv run --locked python scripts/check_site.py` 即可复现 [PR 检查](workflows/check.yml)。脚本先用离线数据测试页面署名，再在临时目录严格构建网站，核对站内链接、锚点、课程清单、搜索索引和站点地图。
 
 ### 如何保留原作者的提交
 
@@ -30,6 +30,20 @@
 
 ## 合并与发布
 
-合并时选择 **Create a merge commit**。GitHub 会保留分支上各次提交的作者和原始提交哈希，另建一条合并记录。代改时避免用 `amend`、`rebase` 或强制推送改写他人的提交。详见 [GitHub 的 PR 合并方式](https://docs.github.com/en/pull-requests/reference/pull-request-merges)。
+合并前对照 PR 中的提交和文件，核对每个人实际修改了哪些页面。代改时避免用 `amend`、`rebase` 或强制推送改写他人的提交。
+
+| 情况 | 合并方式 |
+| --- | --- |
+| 一人独立完成，期间多次修改 | 通常选 **Squash and merge**，用 PR 标题概括这次改动。 |
+| 多人共同修改了相同的页面，接受按合并后的提交时间排序 | 可以选 **Squash and merge**，核对主作者和所有共同作者的署名。 |
+| 各人修改的页面不同、接手他人的 PR，或需要保留原始提交时间和哈希 | 选 **Create a merge commit**，保留各次提交。 |
+
+共同署名对整条提交生效。例如，同学写了十章笔记，维护者只改了第三章的错字。如果把两人共同署名的提交合入全部十章，维护者也会出现在其余九章的页脚。这种情况应保留各自的提交。
+
+多人 Squash 时，在确认合并前检查提交消息。正文后空一行，每位共同作者单独写一行 `Co-authored-by: 姓名 <邮箱>`。使用本人同意公开且已关联 GitHub 账号的邮箱，隐私邮箱可用 GitHub 提供的 `noreply` 地址。详见 [GitHub 共同署名说明](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors)。
+
+Squash 后，下一次修改从最新的 `main` 新建分支，避免把已合并的提交再次带入 PR。详见 [GitHub 的 PR 合并方式](https://docs.github.com/en/pull-requests/reference/pull-request-merges)。
+
+发布和核对页面署名时需要完整的 Git 历史。浅克隆可运行 `git fetch --unshallow origin` 补全历史。发布工作流保留 `fetch-depth: 0`，以便追溯页面更新时间和首次贡献顺序。
 
 合入 `main` 后，维护者决定何时发布。在 GitHub Actions 中选择 [Deploy Wiki](https://github.com/trilliverse/bdma-wiki/actions/workflows/deploy.yml)，从 `main` 手动运行，发布后检查本次改动涉及的页面。

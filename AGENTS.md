@@ -41,3 +41,4 @@
 1. 在仓库根目录运行 `uv run --locked python scripts/check_site.py`，执行与 PR 相同的检查．涉及公式、图表或交互时，运行 `uv run --locked mkdocs serve --dev-addr 127.0.0.1:9876` 并在[本地站点](http://127.0.0.1:9876/bdma-wiki/)核对实际效果．
 2. 检查差异和新增文件，向用户说明改动、验证结果和未核实的内容．**提交前先交由用户审阅，取得明确批准后再 commit．**
 3. 按[维护者协作约定](.github/MAINTAINING.md)使用短期分支，向 `main` 提交 PR．提交信息使用英文，如 `docs(math): add notes on eigenvalues`．代改时保留原作者的提交．推送、发起 PR、合并和部署按用户授权执行．
+4. 单人 PR 通常用 Squash．多人协作时先核对每个人修改的页面，涉及不同页面、接手他人的 PR 或需要保留原始提交记录时用 Merge Commit．多人 Squash 前核对共同作者署名．

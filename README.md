@@ -14,12 +14,12 @@
 
 ## 最近更新
 
-- 2026-12-17　[数学建模与优化](docs/opt/mathematical-modeling/index.md)新增第 3–10 章笔记，并为部分知识点提供交互演示．
-- 2026-12-17　[大数据管理导论](docs/bigdata/bigdata-intro/index.md)新增两套[模拟试题](docs/bigdata/bigdata-intro/exam.md)（2023 A、2023 B），附参考答案与简析．
-- 2026-12-17　[机器学习](docs/ds/machine-learning/index.md)新增第 1–8 章笔记、[计算练习](docs/ds/machine-learning/practice-calculations.md)、[公式速查](docs/ds/machine-learning/cheatsheet.md)和[期末实战攻略](docs/ds/machine-learning/exam-guide.md)．
-- 2026-06-16　[计量经济学](docs/econ/econometrics/index.md)新增 12 章笔记和 [Stata 命令速查](docs/econ/econometrics/stata-reference.md)．
-- 2026-06-11　[运筹学](docs/opt/operations-research/index.md)新增[线性规划与单纯形法](docs/opt/operations-research/linear-programming.md)．
-- 2026-06-10　[最优化理论与方法](docs/opt/optimization/index.md)新增[梯度方法](docs/opt/optimization/gradient-methods.md)、[牛顿法](docs/opt/optimization/newton-method.md)等五篇笔记．
+- 2026-12-17　[数学建模与优化](https://trilliverse.github.io/bdma-wiki/opt/mathematical-modeling/)新增第 3–10 章笔记，并为部分知识点提供交互演示．
+- 2026-12-17　[大数据管理导论](https://trilliverse.github.io/bdma-wiki/bigdata/bigdata-intro/)新增两套[模拟试题](https://trilliverse.github.io/bdma-wiki/bigdata/bigdata-intro/exam/)（2023 A、2023 B），附参考答案与简析．
+- 2026-12-17　[机器学习](https://trilliverse.github.io/bdma-wiki/ds/machine-learning/)新增第 1–8 章笔记、[计算练习](https://trilliverse.github.io/bdma-wiki/ds/machine-learning/practice-calculations/)、[公式速查](https://trilliverse.github.io/bdma-wiki/ds/machine-learning/cheatsheet/)和[期末实战攻略](https://trilliverse.github.io/bdma-wiki/ds/machine-learning/exam-guide/)．
+- 2026-06-16　[计量经济学](https://trilliverse.github.io/bdma-wiki/econ/econometrics/)新增 12 章笔记和 [Stata 命令速查](https://trilliverse.github.io/bdma-wiki/econ/econometrics/stata-reference/)．
+- 2026-06-11　[运筹学](https://trilliverse.github.io/bdma-wiki/opt/operations-research/)新增[线性规划与单纯形法](https://trilliverse.github.io/bdma-wiki/opt/operations-research/linear-programming/)．
+- 2026-06-10　[最优化理论与方法](https://trilliverse.github.io/bdma-wiki/opt/optimization/)新增[梯度方法](https://trilliverse.github.io/bdma-wiki/opt/optimization/gradient-methods/)、[牛顿法](https://trilliverse.github.io/bdma-wiki/opt/optimization/newton-method/)等五篇笔记．
 
 ## 如何参与
 
@@ -85,3 +85,12 @@ uv run --locked python scripts/check_site.py
 [![BDMA Wiki 贡献者头像](https://contrib.rocks/image?repo=trilliverse/bdma-wiki)](https://github.com/trilliverse/bdma-wiki/graphs/contributors)
 
 祝君学业有成，前程似锦！
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=trilliverse%2Fbdma-wiki&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=trilliverse/bdma-wiki&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <img alt="BDMA Wiki 的 GitHub Star 增长曲线" src="https://api.star-history.com/chart?repos=trilliverse/bdma-wiki&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>

@@ -60,6 +60,11 @@ class ContributorTests(unittest.TestCase):
         self.post.assert_called_once()
         self.get.assert_not_called()
 
+    def test_excludes_claude_but_keeps_other_coauthors(self):
+        self.post.return_value = history([commit("old", "A", "claude", "B")])
+        self.git.return_value = "10 old\n"
+        self.assertEqual(self.render("A"), ["A", "B"])
+
     def test_earlier_authors_beyond_first_hundred_commits(self):
         self.post.side_effect = [
             history([commit(str(i), "C") for i in range(100, 0, -1)], "next"),
@@ -78,10 +83,10 @@ class ContributorTests(unittest.TestCase):
         self.git.return_value = "20 new\n10 old\n"
         self.assertEqual(self.render("C", "A", "B"), ["A", "C", "B"])
 
-    def test_offline_keeps_plugin_order_and_filters_cached_system_account(self):
+    def test_offline_keeps_plugin_order_and_filters_excluded_accounts(self):
         self.settings["token"] = ""
         self.get.side_effect = requests.Timeout()
-        self.assertEqual(self.render("B", "web-flow", "A"), ["B", "A"])
+        self.assertEqual(self.render("B", "web-flow", "Claude", "A"), ["B", "A"])
         self.post.assert_not_called()
         self.git.assert_not_called()
 

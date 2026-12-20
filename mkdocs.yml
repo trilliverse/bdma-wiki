@@ -103,7 +103,9 @@ plugins:
       enabled: !ENV [ENABLE_GIT_COMMITTERS, false]
       repository: trilliverse/bdma-wiki
       branch: main
-      exclude_committers: [web-flow]  # GitHub 网页操作使用的系统账号
+      exclude_committers:
+        - web-flow  # GitHub 网页操作使用的系统账号
+        - claude    # 历史提交中的 Claude 共同署名
 
 hooks:
   - hooks/navigation.py
